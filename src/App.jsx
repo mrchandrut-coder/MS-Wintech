@@ -66,6 +66,19 @@ function App() {
         <div className="gallery-grid"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=85" alt="Modern interior with large windows" loading="lazy"/><img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=900&q=85" alt="Modern glass doors" loading="lazy"/><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=85" alt="Modern home architecture" loading="lazy"/></div>
       </div></section>
 
+      <section className="section faq-section" id="faq"><div className="container faq-layout">
+        <div><SectionHeading eyebrow="HELP & INFORMATION" title={<>A few things<br/><em>to know.</em></>} copy="Have a question before you begin? Here are a few useful details. Contact MS WINTECH for product-specific information and a quotation."/><a className="text-link" href={wa('Hello MS WINTECH, I have a question about your uPVC windows and doors.') } target="_blank" rel="noreferrer">Ask us on WhatsApp <ArrowUpRight size={16}/></a></div>
+        <div className="faq-list">{[
+          ['What products does MS WINTECH offer?','MS WINTECH promotes uPVC windows and doors. Contact the team to confirm the available styles, configurations and current options.'],
+          ['Can I request a customised quotation?','Yes. Share your product preference, approximate dimensions and project location through the enquiry form. The team can review your requirement and respond with the next steps.'],
+          ['Do you provide installation?','Professional installation is mentioned in the supplied business promotion. Please confirm project coverage, installation scope and timelines directly with MS WINTECH.'],
+          ['How do I know the final price?','Pricing depends on the selected design, dimensions, hardware and installation requirements. Request a project-specific quotation before making a decision.'],
+          ['Which areas do you serve?','The business promotion lists Mangadu, Chennai. Contact the team to confirm service availability for your exact location.']
+        ].map(([q,a])=><details className="faq-item" key={q}><summary>{q}<span>+</span></summary><p>{a}</p></details>)}</div>
+      </div></section>
+
+      <section className="location-band"><div className="container location-inner"><div><span className="eyebrow light">LOCAL TO CHENNAI</span><h2>Let's plan your<br/><em>next upgrade.</em></h2><p>No. 80, K.K. Nagar, Mangadu, Chennai – 600122</p></div><div className="location-actions"><a className="button button-gold" href="https://www.google.com/maps/search/?api=1&query=No.+80+K.K.+Nagar+Mangadu+Chennai+600122" target="_blank" rel="noreferrer">Find us on Maps <MapPin size={16}/></a><a className="text-link light-link" href="tel:+917305609279">Call 73056 09279 <Phone size={16}/></a></div></div></section>
+
       <section className="quote-band"><div className="container quote-inner"><div><span className="eyebrow light">LET'S TALK ABOUT YOUR SPACE</span><h2>Have a project<br/><em>in mind?</em></h2></div><a className="button button-gold" href="#contact">Get a free quotation <ArrowUpRight size={17}/></a></div></section>
 
       <section className="section contact-section" id="contact"><div className="container contact-grid">

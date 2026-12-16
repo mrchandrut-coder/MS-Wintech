@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Menu, X, ArrowUpRight } from 'lucide-react'
 import Logo from './Logo'
-const links = [['Home','#home'],['About','#about'],['Products','#products'],['Gallery','#gallery'],['Contact','#contact']]
+const links = [['Home','#home'],['About','#about'],['Products','#products'],['Gallery','#gallery'],['FAQs','#faq'],['Contact','#contact']]
 export default function Navbar() {
   const [open,setOpen] = useState(false)
   return <header className="header">
